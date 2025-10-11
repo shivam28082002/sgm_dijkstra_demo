@@ -1,10 +1,11 @@
 import heapq
-
+import time
 def dijkstra(graph, start):
     """
     graph: dict of {node: [(neighbor, weight), ...]}
     start: starting node
     """
+    start_time = time.time()
     distances = {node: float('inf') for node in graph}
     distances[start] = 0
     
